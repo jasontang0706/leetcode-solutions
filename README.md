@@ -121,7 +121,4 @@ Each file includes time and auxiliary space complexity and a short explanation. 
 | 3903 | [Smallest Stable Index I](python/3903-smallest-stable-index-i.py) | Easy | Python | 2026-09-04 | O(n²) | O(n) |
 
 ## Notes
-
-Solutions come from the supplied Markdown export. Indentation and formatting were repaired. Missing return values in the Python3 versions of Remove Duplicates from Sorted Array and Remove Element were restored as the resulting lengths. Count Odd Numbers in an Interval Range uses integer division to return an integer.
-
 Complexity estimates describe the implementations shown. Some approaches use brute force. Python and Python3 are retained as separate submissions when both appear in the export.
